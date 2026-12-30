@@ -1,77 +1,57 @@
 <div align="center">
 
-<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/v5/name-mobile-dark.svg"><source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="./assets/v5/name-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/v5/name-dark.svg"><img src="./assets/v5/name-light.svg" width="100%" alt="Eswar. The first letters are a pen-tool drawing, labelled designer first. The rest are solid, labelled developer now."></picture>
+<picture><source media="(max-width: 640px)" srcset="./assets/v6/hero-mobile.svg"><img src="./assets/v6/hero.svg" width="100%" alt="Terminal window. whoami: Eswar M, full stack and AI developer, Chennai. I design, build and ship web apps, AI products and bots that run on their own. Status: Open to full-time roles, freelance projects and remote work. Skills: frontend/ React, Next.js, TypeScript, Tailwind CSS. backend/ Node.js, Express, Python, FastAPI. ai/ OpenAI, Gemini, LangChain, Streamlit. data/ PostgreSQL, MongoDB, Supabase, Docker."></picture>
 
-I'm Eswar M, a **full stack and AI developer** in Chennai.<br>
-I design, build and ship web apps, AI products and bots that run on their own.
-
-### Open to full-time roles, freelance projects and remote work
-
-[Portfolio](https://eswar-portfolio-developer.vercel.app/) &nbsp;·&nbsp; [Resume](./Eswar_Resume_FS.pdf) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/m--eswar) &nbsp;·&nbsp; [Email](mailto:meswar811@gmail.com)
+<a href="https://eswar-portfolio-developer.vercel.app/"><code>portfolio</code></a> &nbsp;
+<a href="./Eswar_Resume_FS.pdf"><code>resume.pdf</code></a> &nbsp;
+<a href="https://www.linkedin.com/in/m--eswar"><code>linkedin</code></a> &nbsp;
+<a href="mailto:meswar811@gmail.com"><code>email</code></a>
 
 <br>
 
-### Main skills
+### <code>$ ls projects/</code>
 
-<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/v5/skills-mobile-dark.svg"><source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="./assets/v5/skills-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/v5/skills-dark.svg"><img src="./assets/v5/skills-light.svg" width="100%" alt="Frontend: React, Next.js, TypeScript, Tailwind CSS. Backend: Node.js, Express, Python, FastAPI. AI: OpenAI, Gemini, LangChain, Streamlit. Data and cloud: PostgreSQL, MongoDB, Supabase, Docker"></picture>
+<table>
+<tr>
+<td width="150" align="center"><a href="https://budget-bot-frontend-one.vercel.app/"><img src="./assets/v6/budgetbot.webp" width="130" alt="BudgetBot preview"></a></td>
+<td><b>BudgetBot</b><br>Say what you spent and it files the expense for you.<br><sub>React · Express · PostgreSQL · Groq</sub><br><a href="https://budget-bot-frontend-one.vercel.app/"><code>live app</code></a> &nbsp; <a href="https://github.com/WhisperedCloud/BudgetBot"><code>code</code></a></td>
+</tr>
+<tr>
+<td width="150" align="center"><a href="https://tracker-sepia-five-49.vercel.app"><img src="./assets/v6/tasksync.webp" width="130" alt="TaskSync preview"></a></td>
+<td><b>TaskSync</b><br>A shared study planner for groups, on web and Android.<br><sub>React · Supabase · Capacitor</sub><br><a href="https://tracker-sepia-five-49.vercel.app"><code>live app</code></a> &nbsp; <a href="https://github.com/WhisperedCloud/Tracker"><code>code</code></a></td>
+</tr>
+<tr>
+<td width="150" align="center"><a href="https://nova-interviewer.vercel.app"><img src="./assets/v6/novacore.webp" width="130" alt="NovaCore preview"></a></td>
+<td><b>NovaCore</b><br>Technical hiring tests in the browser, from questions to results.<br><sub>Next.js · Monaco Editor · Supabase</sub><br><a href="https://nova-interviewer.vercel.app"><code>live app</code></a> &nbsp; <a href="https://github.com/WhisperedCloud/Interview_Application"><code>code</code></a></td>
+</tr>
+<tr>
+<td width="150" align="center"><a href="https://github.com/WhisperedCloud/insta-reels"><img src="./assets/v6/reels-bot.svg" width="130" alt="Instagram Reels bot preview"></a></td>
+<td><b>Instagram Reels bot</b><br>Makes and posts its own Reels. 147 posted in its first six weeks.<br><sub>Python · GitHub Actions</sub><br><a href="https://github.com/WhisperedCloud/insta-reels"><code>code</code></a></td>
+</tr>
+<tr>
+<td width="150" align="center"><a href="https://resume-toolkites.vercel.app/"><img src="./assets/v6/resume-toolkit.webp" width="130" alt="Resume Toolkit preview"></a></td>
+<td><b>Resume Toolkit</b><br>Scores a resume against ATS checks and shows what to fix.<br><sub>React · TypeScript · Gemini</sub><br><a href="https://resume-toolkites.vercel.app/"><code>live app</code></a> &nbsp; <a href="https://github.com/WhisperedCloud/Resume_Toolkit"><code>code</code></a></td>
+</tr>
+<tr>
+<td width="150" align="center"><a href="https://github.com/WhisperedCloud/Youtube_Video"><img src="./assets/v6/youtube-bot.svg" width="130" alt="YouTube ambience bot preview"></a></td>
+<td><b>YouTube ambience bot</b><br>Turns stock footage into ambience videos. Four scheduled a day.<br><sub>Python · MoviePy · Gemini</sub><br><a href="https://github.com/WhisperedCloud/Youtube_Video"><code>code</code></a></td>
+</tr>
+<tr>
+<td width="150" align="center"><a href="https://hints-hues.vercel.app"><img src="./assets/v6/hints-and-hues.webp" width="130" alt="Hints&amp;Hues preview"></a></td>
+<td><b>Hints&amp;Hues</b><br>A website for a resin art brand.<br><sub>Next.js · TypeScript · GSAP</sub><br><a href="https://hints-hues.vercel.app"><code>live app</code></a> &nbsp; <a href="https://github.com/WhisperedCloud/Hints-Hues"><code>code</code></a></td>
+</tr>
+<tr>
+<td width="150" align="center"><a href="https://aerojet-south-asia.vercel.app"><img src="./assets/v6/aerojet.webp" width="130" alt="AeroJet preview"></a></td>
+<td><b>AeroJet</b><br>A flight booking demo with a live seat map.<br><sub>Next.js · Supabase</sub><br><a href="https://aerojet-south-asia.vercel.app"><code>live app</code></a> &nbsp; <a href="https://github.com/WhisperedCloud/Aerojet_SourceAsia"><code>code</code></a></td>
+</tr>
+</table>
 
-Also: Prisma, Groq, NestJS, MySQL, Firebase, AWS, GitHub Actions, GSAP, Figma and Photoshop
-
-<br>
-
-### Projects
-
-<p align="center">
-  <a href="https://budget-bot-frontend-one.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/budgetbot-dark.webp"><img src="./assets/v4/budgetbot-light.webp" width="49%" alt="BudgetBot: say what you spent and it files the expense"></picture></a>
-  <a href="https://tracker-sepia-five-49.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/tasksync-dark.webp"><img src="./assets/v4/tasksync-light.webp" width="49%" alt="TaskSync: a study planner for groups, on web and Android"></picture></a>
-  <a href="https://budget-bot-frontend-one.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/live-dark.webp"><img src="./assets/v4/live-light.webp" width="24%" alt="Open BudgetBot"></picture></a>
-  <a href="https://github.com/WhisperedCloud/BudgetBot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/code-dark.webp"><img src="./assets/v4/code-light.webp" width="24%" alt="BudgetBot code"></picture></a>
-  <a href="https://tracker-sepia-five-49.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/live-dark.webp"><img src="./assets/v4/live-light.webp" width="24%" alt="Open TaskSync"></picture></a>
-  <a href="https://github.com/WhisperedCloud/Tracker"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/code-dark.webp"><img src="./assets/v4/code-light.webp" width="24%" alt="TaskSync code"></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://nova-interviewer.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/novacore-dark.webp"><img src="./assets/v4/novacore-light.webp" width="49%" alt="NovaCore: technical hiring tests, from questions to results"></picture></a>
-  <a href="https://github.com/WhisperedCloud/insta-reels"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/reels-bot-dark.webp"><img src="./assets/v4/reels-bot-light.webp" width="49%" alt="Instagram bot: makes and posts its own Reels, 147 in six weeks"></picture></a>
-  <a href="https://nova-interviewer.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/live-dark.webp"><img src="./assets/v4/live-light.webp" width="24%" alt="Open NovaCore"></picture></a>
-  <a href="https://github.com/WhisperedCloud/Interview_Application"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/code-dark.webp"><img src="./assets/v4/code-light.webp" width="24%" alt="NovaCore code"></picture></a>
-  <a href="https://github.com/WhisperedCloud/insta-reels"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/code-wide-dark.webp"><img src="./assets/v4/code-wide-light.webp" width="48.5%" alt="Instagram bot code"></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://resume-toolkites.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/resume-toolkit-dark.webp"><img src="./assets/v4/resume-toolkit-light.webp" width="49%" alt="Resume Toolkit: scores your resume and shows what to fix"></picture></a>
-  <a href="https://github.com/WhisperedCloud/Youtube_Video"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/youtube-bot-dark.webp"><img src="./assets/v4/youtube-bot-light.webp" width="49%" alt="YouTube bot: turns stock footage into ambience videos, four scheduled a day"></picture></a>
-  <a href="https://resume-toolkites.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/live-dark.webp"><img src="./assets/v4/live-light.webp" width="24%" alt="Open Resume Toolkit"></picture></a>
-  <a href="https://github.com/WhisperedCloud/Resume_Toolkit"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/code-dark.webp"><img src="./assets/v4/code-light.webp" width="24%" alt="Resume Toolkit code"></picture></a>
-  <a href="https://github.com/WhisperedCloud/Youtube_Video"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/code-wide-dark.webp"><img src="./assets/v4/code-wide-light.webp" width="48.5%" alt="YouTube bot code"></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://hints-hues.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/hints-and-hues-dark.webp"><img src="./assets/v4/hints-and-hues-light.webp" width="49%" alt="Hints&amp;Hues: a website for a resin art brand"></picture></a>
-  <a href="https://aerojet-south-asia.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/aerojet-dark.webp"><img src="./assets/v4/aerojet-light.webp" width="49%" alt="AeroJet: a flight booking demo with a live seat map"></picture></a>
-  <a href="https://hints-hues.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/live-dark.webp"><img src="./assets/v4/live-light.webp" width="24%" alt="Open Hints&amp;Hues"></picture></a>
-  <a href="https://github.com/WhisperedCloud/Hints-Hues"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/code-dark.webp"><img src="./assets/v4/code-light.webp" width="24%" alt="Hints&amp;Hues code"></picture></a>
-  <a href="https://aerojet-south-asia.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/live-dark.webp"><img src="./assets/v4/live-light.webp" width="24%" alt="Open AeroJet"></picture></a>
-  <a href="https://github.com/WhisperedCloud/Aerojet_SourceAsia"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/code-dark.webp"><img src="./assets/v4/code-light.webp" width="24%" alt="AeroJet code"></picture></a>
-</p>
-
-**Building now:** [MusicCollab](https://github.com/WhisperedCloud/MusicCollab), where musicians find each other and finish a song together.
+<code>building now</code> &nbsp; <a href="https://github.com/WhisperedCloud/MusicCollab">MusicCollab</a>, where musicians find each other and finish a song together.
 
 <br>
 
-### Experience
+<picture><source media="(max-width: 640px)" srcset="./assets/v6/log-mobile.svg"><img src="./assets/v6/log.svg" width="100%" alt="Terminal window showing experience. 2026: freelance full stack and AI developer, shipped four AI products for a client: AI Podcaster, AI Rasibalan, Speak to Slides and Chat to Website. 2025 to 2026: full stack developer intern at Highonswift. 2022 to 2026: B.E. Computer Science, Jeppiaar Engineering College, honours in AI and machine learning. Contact: meswar811@gmail.com"></picture>
 
-**Freelance full stack and AI developer** · 2026<br>
-Shipped four AI products for a client: AI Podcaster, AI Rasibalan, Speak to Slides and Chat to Website.
-
-**Full stack developer intern, Highonswift** · 2025 to 2026<br>
-Built React, Node.js and MongoDB applications with generative AI features.
-
-**B.E. Computer Science, Jeppiaar Engineering College** · 2022 to 2026<br>
-Honours in AI and machine learning.
-
-<br>
-
-Have a role or a project in mind? Write to [meswar811@gmail.com](mailto:meswar811@gmail.com)
+<a href="mailto:meswar811@gmail.com"><code>meswar811@gmail.com</code></a>
 
 </div>
