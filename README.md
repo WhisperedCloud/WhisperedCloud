@@ -1,20 +1,19 @@
 <div align="center">
 
-## Eswar M
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/v5/name-mobile-dark.svg"><source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="./assets/v5/name-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/v5/name-dark.svg"><img src="./assets/v5/name-light.svg" width="100%" alt="Eswar. The first letters are a pen-tool drawing, labelled designer first. The rest are solid, labelled developer now."></picture>
 
-**Full stack and AI developer**
-
+I'm Eswar M, a **full stack and AI developer** in Chennai.<br>
 I design, build and ship web apps, AI products and bots that run on their own.
 
-[Portfolio](https://eswar-portfolio-developer.vercel.app/) &nbsp;·&nbsp; [Resume](./Eswar_Resume_FS.pdf) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/m--eswar) &nbsp;·&nbsp; [Email](mailto:meswar811@gmail.com)
-
 ### Open to full-time roles, freelance projects and remote work
+
+[Portfolio](https://eswar-portfolio-developer.vercel.app/) &nbsp;·&nbsp; [Resume](./Eswar_Resume_FS.pdf) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/m--eswar) &nbsp;·&nbsp; [Email](mailto:meswar811@gmail.com)
 
 <br>
 
 ### Main skills
 
-<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/v4/skills-mobile-dark.webp"><source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="./assets/v4/skills-mobile-light.webp"><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/skills-dark.webp"><img src="./assets/v4/skills-light.webp" width="100%" alt="Frontend: React, Next.js, TypeScript, Tailwind CSS. Backend: Node.js, Express, Python, FastAPI. AI: OpenAI, Gemini, LangChain, Streamlit. Data and cloud: PostgreSQL, MongoDB, Supabase, Docker"></picture>
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/v5/skills-mobile-dark.svg"><source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="./assets/v5/skills-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/v5/skills-dark.svg"><img src="./assets/v5/skills-light.svg" width="100%" alt="Frontend: React, Next.js, TypeScript, Tailwind CSS. Backend: Node.js, Express, Python, FastAPI. AI: OpenAI, Gemini, LangChain, Streamlit. Data and cloud: PostgreSQL, MongoDB, Supabase, Docker"></picture>
 
 Also: Prisma, Groq, NestJS, MySQL, Firebase, AWS, GitHub Actions, GSAP, Figma and Photoshop
 
